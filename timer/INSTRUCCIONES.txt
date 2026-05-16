@@ -1,0 +1,42 @@
+════════════════════════════════════════════════════
+   PAUSA ACTIVA TIMER v2 — Instrucciones
+════════════════════════════════════════════════════
+
+── OPCIÓN A: Ejecutar con Python ────────────────────
+1. Instala Python 3.10+ desde https://python.org
+2. Abre una terminal (cmd o PowerShell) en la carpeta
+3. Ejecuta:
+      pip install customtkinter pystray pillow
+      python pausa_activa_timer.py
+
+
+── OPCIÓN B: Generar .exe (recomendado para distribuir)
+1. Instala las dependencias:
+      pip install customtkinter pystray pillow pyinstaller
+
+2. Genera el ejecutable (un solo archivo):
+      pyinstaller --onefile --windowed --name PausaActiva pausa_activa_timer.py
+
+3. El .exe quedará en:  dist/PausaActiva.exe
+   → Cópialo a cualquier PC con Windows y ejecútalo directamente.
+   → NO necesita Python instalado.
+
+
+── FUNCIONES ────────────────────────────────────────
+✔ Reloj countdown con fases: Trabajo / Pausa corta / Pausa larga
+✔ Ventana emergente al iniciar cada pausa (aparece sola)
+✔ Melodía suave al cambiar de fase (sin archivos de audio)
+✔ Ticks suaves en los últimos 5 segundos de cada pausa
+✔ Frases motivacionales editables (botón ✏️ Frases)
+✔ Configuración de tiempos con sliders
+✔ Toggle para activar/desactivar sonido
+✔ Minimiza a la bandeja del sistema
+✔ Configuración guardada en: %USERPROFILE%\.pausa_activa_config.json
+
+
+── NOTAS ────────────────────────────────────────────
+• El sonido usa winsound (librería estándar de Windows).
+  No se necesitan archivos .mp3 ni .wav externos.
+• La configuración y frases personalizadas se guardan
+  automáticamente entre sesiones.
+════════════════════════════════════════════════════
